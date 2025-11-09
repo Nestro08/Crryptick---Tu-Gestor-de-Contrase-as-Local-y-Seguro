@@ -1,0 +1,30 @@
+#Prueba
+# Please enter the commit message for your changes. Lines starting
+# with '#' will be ignored, and an empty message aborts the commit.
+#
+# On branch main
+#
+# Initial commit
+#
+# Changes to be committed:
+#	new file:   .gitignore
+#	new file:   .idea/.gitignore
+#	new file:   .idea/betterCommentsSettings.xml
+#	new file:   .idea/dbnavigator.xml
+#	new file:   .idea/dictionaries/mengu.xml
+#	new file:   .idea/misc.xml
+#	new file:   .idea/modules.xml
+#	new file:   .idea/uiDesigner.xml
+#	new file:   Gestor de contrasenyas.iml
+#	new file:   "Test/A\303\261adirInfoTest.java"
+#	new file:   Test/appTest.java
+#	new file:   "src/A\303\261adirInfo.form"
+#	new file:   "src/A\303\261adirInfo.java"
+#	new file:   src/MainScreen.form
+#	new file:   src/MainScreen.java
+#	new file:   src/RegistroDeUsuario.form
+#	new file:   src/RegistroDeUsuario.java
+#	new file:   src/app.java
+#	new file:   src/mainGUI.form
+#	new file:   src/mainGUI.java
+#
